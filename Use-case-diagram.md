@@ -1,0 +1,1 @@
+![](https://github.com/AlinaSidorova28/Restaurant/blob/master/diagram.jpg)
