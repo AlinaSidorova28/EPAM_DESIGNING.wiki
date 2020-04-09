@@ -1,1 +1,1 @@
-![](https://github.com/AlinaSidorova28/Restaurant/blob/master/diagram.jpg)
+![](https://github.com/AlinaSidorova28/Restaurant/blob/master/Untitled%20Document%20(2).jpg)![]
