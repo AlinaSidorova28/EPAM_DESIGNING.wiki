@@ -1,1 +1,1 @@
-![](https://github.com/AlinaSidorova28/Restaurant/blob/master/Untitled%20Document%20(2).jpg)![]
+(https://github.com/AlinaSidorova28/EPAM_DESIGNING/blob/master/Restaurant/Untitled%20Document%20(2).jpg)
